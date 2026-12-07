@@ -1,0 +1,29 @@
+ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #00f;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+li{
+    color: #fff;
+    list-style: none;
+}
+li:hover{
+    text-decoration: underline;
+}
+
+.hero{
+    background-color: pink;
+    height: 80vh;
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
